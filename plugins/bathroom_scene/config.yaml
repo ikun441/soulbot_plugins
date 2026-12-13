@@ -1,0 +1,22 @@
+api_version: 1
+define:
+  name: 洗手间角色场景
+  author: ikun441
+  version: v0.1.0
+  info: 虚构机器人角色的普通或紧急洗手间场景，可配置憋不住概率，也支持用户陪伴模式；只生成文本。
+parameters:
+  accident_chance:
+    type: integer
+    label: 紧急场景来不及概率（%）
+    default: 25
+    minimum: 0
+    maximum: 100
+  tone:
+    type: enum
+    label: 回复语气
+    description: 生成建议回复时使用的语气。
+    default: playful
+    options: [playful, gentle, direct]
+config:
+  tone: playful
+  accident_chance: 25

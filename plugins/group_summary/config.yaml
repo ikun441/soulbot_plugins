@@ -1,0 +1,11 @@
+api_version: 1
+define:
+  name: 群聊总结
+  author: ikun441
+  version: v0.1.0
+  info: 读取当前 QQ 群中OneBot 实际可读取的有限消息，生成带范围说明的 Markdown 摘要和可选卡片草稿；不会自动发送。
+capabilities: [group_history, text_generation, render]
+requires: []
+parameters: {}
+config: {}
+

@@ -1,0 +1,10 @@
+api_version: 1
+define:
+  name: 图片与视频理解
+  author: ikun441
+  version: v0.1.0
+  info: 读取当前消息中用户提供的图片与有限视频画面，并按问题生成描述。
+capabilities: [media]
+requires: []
+parameters: {}
+config: {}

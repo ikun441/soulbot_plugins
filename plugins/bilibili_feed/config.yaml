@@ -1,0 +1,18 @@
+api_version: 1
+define:
+  name: 哔哩哔哩浏览
+  author: ikun441
+  version: v0.1.0
+  info: 通过宿主媒体服务浏览公开哔哩哔哩内容并返回有限结果。
+capabilities: [search, media]
+requires: [media_viewer]
+parameters:
+  max_results:
+    type: integer
+    label: 单次最多结果数
+    description: 限制每次浏览返回的公开内容条目数量。
+    default: 3
+    minimum: 1
+    maximum: 5
+config:
+  max_results: 3

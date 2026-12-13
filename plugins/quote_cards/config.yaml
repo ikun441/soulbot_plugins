@@ -1,0 +1,24 @@
+api_version: 1
+define:
+  name: 语录卡片
+  author: ikun441
+  version: v0.1.0
+  info: 将用户提供的语录或按主题生成的短句渲染为固定安全引用卡片，可按管理员设置归档到表情库；不会自动发送。
+capabilities: [text_generation, render, emoji]
+requires: []
+parameters:
+  archive_enabled:
+    type: boolean
+    label: 允许归档到表情库
+    description: 开启后，调用者仍须在工具参数中明确请求归档。
+    default: false
+  emoji_category:
+    type: string
+    label: 表情库归档分类
+    description: 卡片归档到宿主表情库时使用的分类名称。
+    default: 语录
+    max_length: 40
+config:
+  archive_enabled: false
+  emoji_category: 语录
+

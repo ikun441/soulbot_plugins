@@ -1,0 +1,38 @@
+api_version: 1
+define:
+  name: 角色周期状态
+  author: ikun441
+  version: v0.1.0
+  info: 管理员可自愿配置虚构机器人角色的经期模拟；仅在私聊提示中加入阶段说明与有限情感参数，不记录用户健康信息。
+capabilities: [prompt_context]
+parameters:
+  enabled:
+    type: boolean
+    label: 启用角色周期模拟
+    description: 仅对虚构的机器人角色生效；关闭后不注入状态或情感参数。
+    default: false
+  cycle_days:
+    type: integer
+    label: 模拟周期长度（天）
+    description: 用于角色设定模拟，不代表医学周期或健康评估。
+    default: 28
+    minimum: 21
+    maximum: 45
+  period_days:
+    type: integer
+    label: 模拟经期持续天数
+    description: 用于角色设定模拟，不代表医学周期或健康评估。
+    default: 5
+    minimum: 2
+    maximum: 10
+  start_date:
+    type: string
+    label: 模拟周期起始日
+    description: 虚构角色的起始日期，按 SoulBot 主机本地日历解释；清除后需设置新的起始日才能恢复。
+    default: ''
+    max_length: 10
+config:
+  enabled: false
+  cycle_days: 28
+  period_days: 5
+  start_date: ''

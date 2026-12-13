@@ -16,6 +16,119 @@
         "README.md": "779a3b9fa5197983d8b293ada3e1691398c929a30c6709d8da2753e021b4c7d0",
         "LICENSE": "05c77a2073f0aaa7aa35c287a77a63a75eeb305fcbf3fab1cb65a0ad92e98f5d"
       }
+    },
+    {
+      "id": "global_memory_rag",
+      "path": "plugins/global_memory_rag",
+      "name": "全局记忆检索",
+      "author": "ikun441",
+      "version": "v0.1.0",
+      "info": "通过宿主授权的记忆 SDK 检索当前会话可见的局部与全局记忆，并提交应记住的事实；沿用宿主审核和过期策略，不另存聊天记录。",
+      "files": {
+        "LICENSE": "05c77a2073f0aaa7aa35c287a77a63a75eeb305fcbf3fab1cb65a0ad92e98f5d",
+        "README.md": "acfa663b62825d7ba113042efdf9593836f4d534eab6cf1c90e5234dc31382d7",
+        "config.yaml": "eaf0a6cb60aad0b572a5f5d8193101e73066acc500d4849a755ba04b1ebf2eef",
+        "plugin.py": "36fb95d04073bd278e4d06a10923abdac0ebfe7e62dbf3e937d3ec8db1b461b9"
+      }
+    },
+    {
+      "id": "cycle_state",
+      "path": "plugins/cycle_state",
+      "name": "角色周期状态",
+      "author": "ikun441",
+      "version": "v0.1.0",
+      "info": "管理员可自愿配置虚构机器人角色的经期模拟；仅在私聊提示中加入阶段说明与有限情感参数，不记录用户健康信息。",
+      "files": {
+        "LICENSE": "05c77a2073f0aaa7aa35c287a77a63a75eeb305fcbf3fab1cb65a0ad92e98f5d",
+        "README.md": "8264dc13ffc168d5e4668926eeb8e0bca459ccc962ae2004eb905fc4ac92eedb",
+        "config.yaml": "ffa5457f2d1772fd0ac94bc556099c5dbca7ef15b337bd6cc9f08e0ddfbbd0ef",
+        "plugin.py": "26cb3292046cd8a5bcf3b484fc4fc333cb0645c07df3b324be54c724937b1000"
+      }
+    },
+    {
+      "id": "bathroom_scene",
+      "path": "plugins/bathroom_scene",
+      "name": "洗手间角色场景",
+      "author": "ikun441",
+      "version": "v0.1.0",
+      "info": "虚构机器人角色的普通或紧急洗手间场景，可配置憋不住概率，也支持用户陪伴模式；只生成文本。",
+      "files": {
+        "LICENSE": "05c77a2073f0aaa7aa35c287a77a63a75eeb305fcbf3fab1cb65a0ad92e98f5d",
+        "README.md": "31b49a8ea03b920961a4b37da594c4d781b6b75fec33862007bc9e917790f30c",
+        "config.yaml": "577a1ce10b6d36e302ac22c6a69c0c074f7e7088e90ffc71c40e8de37415c266",
+        "plugin.py": "e1fffcfd71e27493df8ce5eedcaefccda759c98d78bb4707c19843becfead145"
+      }
+    },
+    {
+      "id": "media_viewer",
+      "path": "plugins/media_viewer",
+      "name": "图片与视频理解",
+      "author": "ikun441",
+      "version": "v0.1.0",
+      "info": "读取当前消息中用户提供的图片与有限视频画面，并按问题生成描述。",
+      "files": {
+        "LICENSE": "05c77a2073f0aaa7aa35c287a77a63a75eeb305fcbf3fab1cb65a0ad92e98f5d",
+        "README.md": "78835044c867dd74832e03bd24d94aa26a6ba7eeee05eb7ece590c9d692d9f6f",
+        "config.yaml": "4e6c9510363ab332185f640344d8d23ac1db6cb9ae89775806bc747f4361ceb4",
+        "plugin.py": "8e9d35d617a836e07859a4160475d6f09ae0c9a51da1479d09104cdbc6a930d4"
+      }
+    },
+    {
+      "id": "douyin_feed",
+      "path": "plugins/douyin_feed",
+      "name": "抖音浏览",
+      "author": "ikun441",
+      "version": "v0.1.0",
+      "info": "通过宿主媒体服务浏览公开抖音内容并返回有限结果。",
+      "files": {
+        "LICENSE": "05c77a2073f0aaa7aa35c287a77a63a75eeb305fcbf3fab1cb65a0ad92e98f5d",
+        "README.md": "abd623316a8ae0503c3e097c1a0ddadb3a71d78ba7faead211d831058b979e2f",
+        "config.yaml": "2fa450a37aa09c88e07055d4f977eceb712bb64e14d25724a4d5d215bc458e02",
+        "plugin.py": "a179540fcebe68bea699b16535329a09bc55a9a4d1eca82ce5e26502a43d0f43"
+      }
+    },
+    {
+      "id": "bilibili_feed",
+      "path": "plugins/bilibili_feed",
+      "name": "哔哩哔哩浏览",
+      "author": "ikun441",
+      "version": "v0.1.0",
+      "info": "通过宿主媒体服务浏览公开哔哩哔哩内容并返回有限结果。",
+      "files": {
+        "LICENSE": "05c77a2073f0aaa7aa35c287a77a63a75eeb305fcbf3fab1cb65a0ad92e98f5d",
+        "README.md": "37d78d6a415e16d825211bb5384537948f070c80f6cba0fedd7a21310f7e66dc",
+        "config.yaml": "2e258d36037bc9777fe6ed65a8d11b0694df6fc6441da9f00b867a7d6b4dbb79",
+        "plugin.py": "f588e8777370e606c27d22a0aa203611f84be277a629ea64ac96b9d341645e72"
+      }
+    },
+    {
+      "id": "quote_cards",
+      "path": "plugins/quote_cards",
+      "name": "语录卡片",
+      "author": "ikun441",
+      "version": "v0.1.0",
+      "info": "将用户提供的语录或按主题生成的短句渲染为固定安全引用卡片，可按管理员设置归档到表情库；不会自动发送。",
+      "files": {
+        "LICENSE": "57ec2e4cbdd8c41a84ac27fcd825a3a30ae1b4a69c88b59163b32feb5c7815a6",
+        "README.md": "9c1d272312d5b1afc8311911038e12b6626a4e78c9314b663d56eb4d81804f54",
+        "config.yaml": "407f6bcd468f30cff8303fa47519d5396a88db4ebecaf2067925a9385c1ff01c",
+        "library.py": "77e590c7bdc64c8154e0fe8bdbd3ad8740095d8cada166d61e6b47fda022b3ca",
+        "plugin.py": "27d8c242ec23b7a48da24b55cbceb0d5a29905eef75593c547d1dc829208b361"
+      }
+    },
+    {
+      "id": "group_summary",
+      "path": "plugins/group_summary",
+      "name": "群聊总结",
+      "author": "ikun441",
+      "version": "v0.1.0",
+      "info": "读取当前 QQ 群中OneBot 实际可读取的有限消息，生成带范围说明的 Markdown 摘要和可选卡片草稿；不会自动发送。",
+      "files": {
+        "LICENSE": "57ec2e4cbdd8c41a84ac27fcd825a3a30ae1b4a69c88b59163b32feb5c7815a6",
+        "README.md": "8ed22e8e430dedc93eacd48cef3c15a80f339e917e03f79d7d775c59de0d7aa9",
+        "config.yaml": "812ffbd1b2184661df162fc226f92b6d07b90a2929d8db32429039a5d3722df6",
+        "plugin.py": "6d2122723878c27c5188c1d20e9ea91413a5a5af773c0ca0db599a2bb4398a90"
+      }
     }
   ]
 }

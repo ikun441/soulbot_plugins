@@ -171,3 +171,12 @@ Python 插件在当前系统用户权限下执行。SDK 的工具权限并非系
 `api.on_close(async_cleanup)` 最多注册一个清理回调，在禁用插件或宿主正常关闭时调用，宿主最多等待 20 秒。插件负责取消并等待其内部任务，清理仅能针对自己确实持有的资源；不提供开机自动启动回调。宿主崩溃不能保证执行清理，插件必须说明恢复规则，不得凭旧 PID 文件终止其他进程。
 
 SDK 的这些控制仍不是 OS 沙箱。不能向模型暴露任意 Shell、启动参数、外部服务密钥或未经清理的日志。
+
+
+## 8. SoulBot v2.8.0 能力与依赖扩展
+
+api_version 保持 1，新增可选根字段 capabilities（能力名列表）和 requires（插件 ID 列表），旧插件省略时为空。允许能力：memory、search、prompt_context、group_history、text_generation、render、emoji、media。未知或重复项拒绝；依赖必须使用有效插件 ID，不能自依赖。
+
+启用依赖方之前先安装并启用依赖；缺失、关闭、代码摘要变化或循环依赖会阻止启用/调用。恢复按依赖顺序执行，失败依赖不自动绕过。配置修改与代码核对继续沿用原 revision 和摘要机制。capabilities 是宿主调用契约，不新增逐能力授权 UI，也不提供 OS 沙箱。
+
+SDK 签名和边界见 [功能开发文档](docs/FEATURE_DEVELOPMENT.md)。prompt_context 需在 manifest 声明同名能力，只用于受控私聊请求；提示与情感增量仅作用当前请求快照。
